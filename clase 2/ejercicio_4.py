@@ -1,0 +1,12 @@
+# Ejercicio 4
+# Solicitar al usuario que ingrese dos números y mostrar cuál de los dos es menor. Considerar el caso en que ambos números son iguales.
+
+nro_1 = int(input("Ingrese un número: "))
+nro_2 = int(input("Ingrese otro número: "))
+
+if nro_1 > nro_2:
+   print(f"{nro_2} es menor")
+elif nro_2 > nro_1:
+   print(f"{nro_1} es menor")
+else:
+   print(f"{nro_1} son iguales")
