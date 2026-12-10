@@ -1,0 +1,6 @@
+# Archivos CSV
+*.csv
+
+# Archivos Word
+*.doc
+*.docx
